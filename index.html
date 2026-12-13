@@ -1596,6 +1596,14 @@
     .sess-card.on .sess-day { color: #fff; }
     .sess-card.on .sess-status { background: #fff; color: var(--wd-ink); }
     #page-lectures .panel { margin-top: 0; }
+    /* The final project: a warm coffee tint, like its key visual */
+    .sess-card.project { background: oklch(0.93 0.04 70); }
+    .sess-card.project .sess-day { color: oklch(0.42 0.08 50); }
+    .sess-card.project.on { background: var(--wd-ink); }
+    .sess-card.project.on .sess-day { color: #fff; }
+    .soon-teaser { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .soon-teaser img { width: 100%; display: block; border-radius: 28px; border: 6px solid #fff; box-shadow: 0 20px 50px oklch(0.5 0.15 355 / 0.15); }
+    .soon-teaser figcaption { font-size: 13px; color: oklch(0.45 0.07 355); text-align: center; }
 
     /* Player profile bar (lilac) */
     .player-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 20px; border-radius: 22px; background: oklch(0.94 0.04 320); margin-top: -10px; }
@@ -2834,7 +2842,15 @@ const SESSIONS = [
   { kind: "lecture", tabLabel: "Session 4", date: "2026-10-30",
     title: "Managing Media Campaigns & the Brief",
     speaker: "Madina Kalyayeva, ESSEC Business School",
-    data: LECTURE_4 }
+    data: LECTURE_4 },
+  // The final group project: a "coming soon" tab with a first look at our design
+  { kind: "project", tabLabel: "Final project", date: "2026-12-16",
+    title: "Nespresso Parfums: our omni-channel launch",
+    speaker: "Group C8 · pitch on 16 December 2026",
+    data: null,
+    teaser: { src: "images/final-project.jpg",
+              alt: "Nespresso Parfums key visual: perfume bottles with capsule-shaped caps around a Nespresso N drawn in coffee beans",
+              note: "A hypothetical launch imagined for our final group project, not affiliated with Nespresso." } }
 ];
 
 // The two big tabs on the Sessions page, in the order they appear
@@ -4442,8 +4458,9 @@ function buildLectures(page) {
   ordered.forEach(({ s, index }, k) => {
     const done = s.date !== "" && s.date <= today;   // today or in the past
     const guest = s.kind === "guest";
+    const project = s.kind === "project";
     const li = el("li");
-    const a = el("a", "sess-card" + (guest ? " guest" : ""));
+    const a = el("a", "sess-card" + (guest ? " guest" : "") + (project ? " project" : ""));
     a.href = "#lectures/" + (index + 1);
     a.style.setProperty("--tint", "oklch(0.94 0.045 " + Math.round((355 + k * 47) % 360) + ")");   // each card its own tint
     const date = el("div", "sess-date");
@@ -4454,9 +4471,10 @@ function buildLectures(page) {
     } else {
       date.append(el("span", "sess-day", "TBA"), el("span", "sess-month", "date to come"));
     }
-    const status = guest ? ["reflection", "My reflection"] : done ? ["done", "✓ Done"] : s.date ? ["upcoming", "Upcoming"] : ["tbc", "Coming soon"];
+    const status = project && !s.data ? ["tbc", "Coming soon"]
+                 : guest ? ["reflection", "My reflection"] : done ? ["done", "✓ Done"] : s.date ? ["upcoming", "Upcoming"] : ["tbc", "Coming soon"];
     const top = el("div", "sess-top");
-    top.append(el("span", "sess-label", (guest ? "★ " : "") + s.tabLabel), el("span", "sess-status " + status[0], status[1]));
+    top.append(el("span", "sess-label", (guest ? "★ " : project ? "✦ " : "") + s.tabLabel), el("span", "sess-status " + status[0], status[1]));
     const info = el("div", "sess-info");
     info.append(top, el("strong", "sess-title", s.title));
     a.append(date, info);
@@ -4490,7 +4508,7 @@ function buildLectures(page) {
 
 // "Guest lecture · 9 October 2026"
 function sessionMeta(session) {
-  const kind = session.kind === "guest" ? "Guest lecture" : "Lecture";
+  const kind = session.kind === "guest" ? "Guest lecture" : session.kind === "project" ? "Final group project" : "Lecture";
   if (!session.date) return kind + " · " + session.tabLabel;
   return kind + " · " + new Date(session.date + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 }
@@ -4544,13 +4562,24 @@ function renderComingSoon(panel, session) {
     el("span", "eyebrow", sessionMeta(session)),
     el("h2", "", session.title),
     el("span", "lecture-speaker", session.speaker),
-    el("p", "soon-note", "Notes coming soon ✿")
+    el("p", "soon-note", session.teaser ? "Coming soon ✿" : "Notes coming soon ✿")
   );
   const dots = el("div", "soon-dots");
   dots.setAttribute("aria-hidden", "true");
   dots.append(el("span"), el("span"), el("span"));
   card.append(dots);
   panel.append(card);
+
+  // A first look at the design (e.g. the final project's key visual)
+  if (session.teaser) {
+    const figure = el("figure", "soon-teaser");
+    const img = el("img");
+    img.src = session.teaser.src;
+    img.alt = session.teaser.alt;
+    figure.append(img);
+    if (session.teaser.note) figure.append(el("figcaption", "", session.teaser.note));
+    panel.append(figure);
+  }
 }
 
 /* ---------- Games ---------- */
