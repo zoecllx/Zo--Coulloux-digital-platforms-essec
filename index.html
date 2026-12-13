@@ -1890,7 +1890,7 @@ const HOME = {
   ],
   latest: {
     session: 3,                                   // its position in SESSIONS (avatars come from its "people")
-    tag: "● Latest guest session · 30 Oct 2026",
+    tag: "● Featured guest session · 30 Oct 2026",
     image: "images/ai-marketing-1.jpg",
     imageAlt: "Our class with Nick Goh after his session on building an AI marketing team",
     titleStart: "Building an ",
@@ -2797,6 +2797,162 @@ const GUEST_2 = {
   ]
 };
 
+/* ---------- GUEST 4: M+C Saatchi Performance, AI and brand sameness (4 Dec 2026, morning) ---------- */
+const GUEST_4 = {
+  summary: "M+C Saatchi Performance showed how AI is changing media and creative work, and the risk that comes with it: " +
+           "when everyone uses the same models, the same training data and the same defaults, brands start to look alike. " +
+           "Their answer: let AI take the hours out of making, and spend them on thinking.",
+
+  sections: [
+    {
+      type: "stats",
+      title: "The numbers behind the talk",
+      intro: "From the slides (Smartly 2026 Digital Advertising Trends, Google I/O 2026, Alphabet, OpenAI).",
+      items: [
+        { value: 173, prefix: "+", suffix: "%", label: "Growth of AI as a conversation topic on socials" },
+        { value: 86, suffix: "%", label: "Marketers who have seen AI work that looks like a competitor's" },
+        { value: 2.5, decimals: 1, suffix: "B", label: "Monthly users of Google AI Overviews", note: "plus 1B+ on Google AI Mode" },
+        { value: 950, suffix: "M", label: "Monthly users of the Gemini app" },
+        { value: 900, suffix: "M", label: "Weekly users of ChatGPT" },
+        { value: 3, suffix: " of 7", label: "Job candidates with a unique answer", note: "and only 1 of them was hired" }
+      ]
+    },
+
+    {
+      type: "cards",
+      title: "A full-funnel agency",
+      intro: "What M+C Saatchi Performance offers, from insight to measurement. Click each one.",
+      items: [
+        { name: "Supporting services",
+          detail: "Research & insights (audience and category insight for media strategy), creative production at scale, SEO/GEO/ASO to be visible in search, AI answers and app stores, and media measurement." },
+        { name: "Media planning & activation",
+          detail: "Paid search and paid social, affiliate, programmatic (real-time bidding on the open web), direct publishers, streaming and connected TV, and offline media (TV, radio, OOH, print)." },
+        { name: "Supporting products",
+          detail: "Creative IQ (how to drive better creative performance), OneView (AI-powered media effectiveness combining incrementality testing and MMM) and Growth Navigator (planning, reporting and optimisation)." },
+        { name: "AI is not new",
+          detail: "1956: the Logic Theorist. 1966: ELIZA, the first chatbot, tested at MIT. 1997: AI beats Garry Kasparov at chess. Today: AI art and text tools launched with much fanfare." },
+        { name: "In media, AI means better everything",
+          detail: "Better targeting, optimisation and ad delivery, plus saved time. A loop: investment builds better models, better models improve delivery and measurement, which trains the models further." },
+        { name: "AI in search",
+          detail: "Where the hype is loudest and the data is clearest: billions of people now meet an AI answer before they meet a brand." }
+      ]
+    },
+
+    {
+      type: "compare",
+      title: "The sameness problem",
+      intro: "Switch between the problem AI creates and how the agency answers it.",
+      labels: ["The problem", "The answer"],
+      items: [
+        { topic: "The great convergence",
+          before: "Same models, same training data, same defaults: AI pulls every brand towards the same average.",
+          after:  "When everyone can make more, being different becomes rare, and therefore valuable." },
+        { topic: "A cautionary tale",
+          before: "Jyske Bank's March 2026 film, a campaign about not being average, turned out to look like an earlier SpareBank 1 ad.",
+          after:  "Tools power production; people decide what ships." },
+        { topic: "Hiring tales",
+          before: "Asked what they would change about Grab Mart in 2027, 4 of 7 shortlisted candidates said the same thing and 2 had the same slide.",
+          after:  "Only 3 of 7 had unique answers, and one of them got the job." },
+        { topic: "How the work changes",
+          before: "Before AI, production and versioning took most of the time; insight and idea got a thin slice.",
+          after:  "AI takes the hours out of making (production, versions); people spend them on thinking: insight, idea and craft." },
+        { topic: "The creative AI stack",
+          before: "Figma, Adobe, Canva, ChatGPT, Firefly and more: everyone has access to the same tools.",
+          after:  "The difference is in the people who brief them, judge the output and decide what is worth shipping." }
+      ]
+    },
+
+    {
+      type: "analysis",
+      title: "My analysis",
+      blocks: [
+        { heading: "What stayed with me",
+          prompt: "",
+          text: ["The hiring story. Seven shortlisted candidates, one question about Grab Mart, and four gave the same answer, two with the same slide. As a student who will soon be on the other side of that table, it was a wake-up call: if I let AI think for me, I become interchangeable. The one person who was hired had something AI could not average out, a point of view."] },
+        { heading: "Key insights",
+          prompt: "",
+          text: ["AI makes making cheap, so thinking becomes the luxury. The slide comparing the workflow before and with AI said it all: production shrinks, while insight, idea and craft grow. And with billions of people meeting an AI answer before they meet a brand, being found (SEO, GEO) and being recognisable now matter as much as being seen."] },
+        { heading: "Through my luxury lens",
+          prompt: "",
+          text: ["Luxury lives on distinctiveness: a silhouette, a monogram, a tone of voice you recognise in a second. Sameness is the death of desire. The Jyske Bank story is almost poetic: a campaign about not being average that looked like someone else's. For a Maison, that would be a disaster, which is why brand codes, heritage and a human creative director matter even more in the AI era."] },
+        { heading: "How I apply it",
+          prompt: "",
+          text: ["I already felt it while building this website: I chose my own palette, my own fonts and my name in Amoresa so it would not look like every other AI-made site. For our Nespresso Parfums project, I want us to use AI for production and versions, but keep the insight and the big idea handmade. And for my job applications, the lesson is simple: my answer has to sound like me."] },
+        { heading: "My opinion",
+          prompt: "",
+          text: ["I agree with the message, with one nuance: AI does not create sameness on its own, lazy briefs and default settings do. Used with a strong brief, real taste and the courage to reject the first output, AI can actually free time for originality. Tools power production, people decide what ships, and I would add: people decide what is worth making in the first place."] }
+      ]
+    },
+
+    {
+      type: "quote",
+      text: "When everyone can make more, being different becomes rare."
+    }
+  ]
+};
+
+/* ---------- GUEST 5: TikTok, the TikTok effect (4 Dec 2026, afternoon) ---------- */
+const GUEST_5 = {
+  summary: "TikTok presented the TikTok effect: a platform that is entertainment first, yet drives impact across the whole funnel, " +
+           "building brands and driving commerce at the same time. The session decoded content, creators, sales and what comes next with AI, " +
+           "and ended with a Q&A.",
+
+  sections: [
+    {
+      type: "stats",
+      title: "TikTok's parent company in numbers",
+      intro: "ByteDance across Enterprise, Consumer, Media and Commerce, with apps such as TikTok, CapCut, Lemon8 and Pangle.",
+      items: [
+        { value: 2, prefix: ">", suffix: "B", label: "Global monthly active users across all its apps" },
+        { value: 150, prefix: ">", label: "Markets" },
+        { value: 35, label: "Languages" },
+        { value: 150000, prefix: ">", label: "Employees", note: "in 30+ offices worldwide" }
+      ]
+    },
+
+    {
+      type: "cards",
+      title: "Entertainment that drives full-funnel impact",
+      intro: "Everyone knows TikTok by now: its pitch to brands is that entertainment works at every stage. Click each one.",
+      items: [
+        { name: "Build brands",
+          detail: "Products become stars of creators' content: the beauty brands on the slide (CeraVe, Paula's Choice, NYX) grew through TikTok culture." },
+        { name: "Drive commerce",
+          detail: "\"TikTok made me buy it\": discovery and purchase happen in the same scroll, from a video to the shop." },
+        { name: "The session's agenda",
+          detail: "1. The TikTok effect. 2. Decoding content. 3. Decoding creators. 4. Decoding sales. 5. Decoding what's next with AI. 6. Q&A." }
+      ]
+    },
+
+    {
+      type: "analysis",
+      title: "My analysis",
+      blocks: [
+        { heading: "What stayed with me",
+          prompt: "",
+          text: ["How TikTok presents itself: not as a social network but as entertainment that drives the full funnel. It's a confident claim, and the numbers behind ByteDance (more than 2 billion monthly users across its apps) make it hard to argue with. What struck me most is that TikTok now sells itself as much on commerce as on culture."] },
+        { heading: "Key insights",
+          prompt: "",
+          text: ["TikTok collapses the funnel: awareness, consideration and purchase can happen in one scroll, which is exactly what \"TikTok made me buy it\" means. It connects with what we saw in class: TikTok has the highest organic engagement of all platforms (2.60%, Session 3) and TikTok Shop's GMV in Southeast Asia doubled to US$45.6B (Session 2). Creators are not a channel anymore, they are the media."] },
+        { heading: "Through my influence lens",
+          prompt: "",
+          text: ["Having worked on influence campaigns at Storyz, I recognised the logic immediately: on TikTok, native creator content beats polished brand ads. Brands have to brief creators like partners, give them freedom and accept a loss of control. The skill is choosing the right voices, not writing the perfect script."] },
+        { heading: "The luxury question",
+          prompt: "",
+          text: ["TikTok is abundance and speed; luxury is scarcity and restraint. \"TikTok made me buy it\" works for a CeraVe cleanser, much less for a handbag at several thousand euros. I think luxury brands should use TikTok for culture and storytelling (behind the scenes, craft, music, the people who make the products) rather than for selling, and keep the purchase in their own world."] },
+        { heading: "Morning vs afternoon",
+          prompt: "",
+          text: ["The two sessions of the day spoke to each other. In the morning, M+C Saatchi warned that AI makes every brand look the same; in the afternoon, TikTok showed a platform built on trends that everyone copies. My takeaway: on TikTok too, the brands that win are not the ones that follow every trend, but the ones that bring a point of view people recognise in the first second."] }
+      ]
+    },
+
+    {
+      type: "quote",
+      text: "Entertainment that seamlessly drives full-funnel impact: build brands and drive commerce."
+    }
+  ]
+};
+
 /* -----------------------------------------------------------------
    PASTE THE NEXT LECTURE HERE
    Copy LECTURE_1, rename it LECTURE_2, and change the text.
@@ -2850,7 +3006,15 @@ const SESSIONS = [
     data: null,
     teaser: { src: "images/final-project.jpg",
               alt: "Nespresso Parfums key visual: perfume bottles with capsule-shaped caps around a Nespresso N drawn in coffee beans",
-              note: "A hypothetical launch imagined for our final group project, not affiliated with Nespresso." } }
+              note: "A hypothetical launch imagined for our final group project, not affiliated with Nespresso." } },
+  { kind: "guest", tabLabel: "Guest · M+C Saatchi", date: "2026-12-04",
+    title: "AI and the Sameness Problem: Being Different When Everyone Can Make More",
+    speaker: "M+C Saatchi Performance (guest speakers, morning session)",
+    data: GUEST_4 },
+  { kind: "guest", tabLabel: "Guest · TikTok", date: "2026-12-04",
+    title: "The TikTok Effect: Decoding Content, Creators, Sales and AI",
+    speaker: "TikTok (guest speakers, afternoon session)",
+    data: GUEST_5 }
 ];
 
 // The two big tabs on the Sessions page, in the order they appear
@@ -3324,10 +3488,89 @@ const BANK_GUEST_2 = {
   ]
 };
 
+const BANK_GUEST_4 = {
+  session: SESSIONS[8],
+  rounds: [
+    {
+      type: "sort",
+      title: "Thinking or Making?",
+      instructions: "In the AI-era workflow, is this people-led thinking or AI-accelerated making?",
+      buckets: ["Thinking: people-led", "Making: AI-accelerated"],
+      questions: [
+        { prompt: "Finding the consumer insight", answer: "Thinking: people-led", explain: "Insight grows in the AI workflow, and stays human." },
+        { prompt: "Having the big idea", answer: "Thinking: people-led", explain: "The idea is where brands become different." },
+        { prompt: "Producing the assets", answer: "Making: AI-accelerated", explain: "AI takes the hours out of production." },
+        { prompt: "Creating versions for every format", answer: "Making: AI-accelerated", explain: "Versioning shrinks with AI." },
+        { prompt: "The final craft and deciding what ships", answer: "Thinking: people-led", explain: "Tools power production; people decide what ships." }
+      ]
+    },
+    {
+      type: "higherLower",
+      title: "Higher or Lower: AI Everywhere",
+      instructions: "Is the real number higher or lower than our guess?",
+      questions: [
+        { prompt: "Marketers who have seen AI work that looks like a competitor's", guess: "50%",
+          answer: "Higher", explain: "86% (Smartly, 2026)." },
+        { prompt: "Monthly users of Google AI Overviews", guess: "1 billion",
+          answer: "Higher", explain: "2.5 billion." },
+        { prompt: "Weekly users of ChatGPT", guess: "1.5 billion",
+          answer: "Lower", explain: "900 million." },
+        { prompt: "Shortlisted candidates with a unique Grab Mart answer (out of 7)", guess: "5",
+          answer: "Lower", explain: "Only 3, and one of them was hired." }
+      ]
+    },
+    {
+      type: "match",
+      title: "Which Service?",
+      instructions: "Which part of the agency's full-funnel offer is it?",
+      choices: ["Supporting services", "Media planning & activation", "Supporting products"],
+      questions: [
+        { prompt: "SEO/GEO/ASO", answer: "Supporting services", explain: "Organic tactics to boost visibility for apps and websites." },
+        { prompt: "Programmatic", answer: "Media planning & activation", explain: "Real-time bidding for placements on the open web." },
+        { prompt: "OneView", answer: "Supporting products", explain: "AI-powered media effectiveness: incrementality testing plus MMM." },
+        { prompt: "Streaming TV and connected TV", answer: "Media planning & activation", explain: "Buying across OTT and CTV platforms." },
+        { prompt: "Creative IQ", answer: "Supporting products", explain: "Answers how to drive better creative performance." }
+      ]
+    }
+  ]
+};
+
+const BANK_GUEST_5 = {
+  session: SESSIONS[9],
+  rounds: [
+    {
+      type: "higherLower",
+      title: "Higher or Lower: TikTok's World",
+      instructions: "Is the real number higher or lower than our guess?",
+      questions: [
+        { prompt: "Monthly active users across all of ByteDance's apps", guess: "1 billion",
+          answer: "Higher", explain: "More than 2 billion." },
+        { prompt: "Markets where ByteDance operates", guess: "200",
+          answer: "Lower", explain: "More than 150." },
+        { prompt: "Languages", guess: "20",
+          answer: "Higher", explain: "35." },
+        { prompt: "Organic engagement rate on TikTok (Session 3)", guess: "1%",
+          answer: "Higher", explain: "2.60%, the highest of all platforms." }
+      ]
+    },
+    {
+      type: "text",
+      title: "Bonus Question",
+      instructions: "One last one, worth a bonus point!",
+      questions: [
+        { prompt: "Finish the famous phrase: \"TikTok made me…\"",
+          accept: ["buy it", "buy"], answer: "TikTok made me buy it",
+          hint: "Hint: it's what happens when discovery and purchase meet in one scroll.",
+          explain: "Entertainment that drives commerce: from a creator's video straight to the shop." }
+      ]
+    }
+  ]
+};
+
 // The big tabs on the Games page, in order. A game goes in the category
 // matching its "kind"; quizzes have no kind and go under "quiz".
 const GAME_CATEGORIES = [
-  { kind: "quiz",     label: "Quizzes",  note: "6 themes · multiple choice" },
+  { kind: "quiz",     label: "Quizzes",  note: "8 themes · multiple choice" },
   { kind: "wordle",   label: "Pinkle",   note: "Word game · 6 tries" },
   { kind: "hangman",  label: "Hangman",  note: "Find the course term" },
   { kind: "akinator", label: "Akinator", note: "Guess the genie's concept" }
@@ -3378,6 +3621,18 @@ const GAMES = [
     takeaway: "AI drafts, researches and scores; people approve, verify and keep the taste.",
     rounds: [fromBank(BANK_GUEST_2, 1), fromBank(BANK_GUEST_2, 2), fromBank(BANK_GUEST_2, 3), fromBank(BANK_GUEST_2, 4)]
   },
+  {
+    tabLabel: "Beat the Sameness",
+    intro: "M+C Saatchi Performance's warning: what stays human, the numbers behind AI everywhere, and the agency's full-funnel offer.",
+    takeaway: "AI takes the hours out of making; spend them on thinking, because being different is now rare.",
+    rounds: [fromBank(BANK_GUEST_4, 1), fromBank(BANK_GUEST_4, 2), fromBank(BANK_GUEST_4, 3)]
+  },
+  {
+    tabLabel: "The TikTok Effect",
+    intro: "How big is TikTok's world, and what does \"TikTok made me buy it\" really mean for brands?",
+    takeaway: "Entertainment that drives the full funnel: creators are the media.",
+    rounds: [fromBank(BANK_GUEST_5, 1), fromBank(BANK_GUEST_5, 2)]
+  },
 
   /* ---------- WORD GAME (Wordle style) ----------
      kind: "wordle" → drawn by createWordGame() instead of createGame().
@@ -3414,7 +3669,9 @@ const GAMES = [
       { word: "SPEND", clue: "Social ad spend in Singapore grew 15.2% to US$588M in 2025." },
       { word: "VIEWS", clue: "Video views is one of the Engagement objective's options on Meta." },
       { word: "BRIEF", clue: "The most important document in a campaign: AI drafts it, humans decide." },
-      { word: "SKILL", clue: "Each member of Nick Goh's AI marketing team was a Claude skill." }
+      { word: "SKILL", clue: "Each member of Nick Goh's AI marketing team was a Claude skill." },
+      { word: "TREND", clue: "On TikTok, the brands that win bring a point of view, not just the latest trend." },
+      { word: "CRAFT", clue: "With AI, production shrinks while insight, idea and craft stay people-led." }
     ]
   },
 
@@ -3449,7 +3706,10 @@ const GAMES = [
       { word: "REVERSE BRIEF", hint: "Session 4 · The brief", explain: "Go back to the client to confirm objectives when the brief is unclear." },
       { word: "MEDIA PLANNER", hint: "Session 4 · Media team", explain: "Media buyers, planners and the creative team all work from the brief." },
       { word: "AGENTIC WORKFLOW", hint: "Yellow Pages · AI team", explain: "Nick Goh's lightweight, human-guided chain of AI agents." },
-      { word: "KEY VISUAL", hint: "Yellow Pages · Production", explain: "The Designer agent created Terra's key visuals with Higgsfield." }
+      { word: "KEY VISUAL", hint: "Yellow Pages · Production", explain: "The Designer agent created Terra's key visuals with Higgsfield." },
+      { word: "SAMENESS", hint: "M+C Saatchi · AI", explain: "86% of marketers have seen AI work that looks like a competitor's." },
+      { word: "CONVERGENCE", hint: "M+C Saatchi · AI", explain: "Same models, same training data, same defaults." },
+      { word: "FULL FUNNEL", hint: "TikTok · The TikTok effect", explain: "Entertainment that builds brands and drives commerce." }
     ]
   },
 
@@ -3468,6 +3728,7 @@ const GAMES = [
       { tag: "launchlab", text: "Was it in the LaunchLab session?" },
       { tag: "session3",  text: "Was it covered in Session 3?" },
       { tag: "session4",  text: "Was it covered in Session 4 or the Yellow Pages session?" },
+      { tag: "dec4",      text: "Was it in the M+C Saatchi or TikTok session (4 Dec)?" },
       { tag: "type",      text: "Is it one of the 10 types of digital marketing platforms?" },
       { tag: "metric",    text: "Is it something you measure (a metric)?" },
       { tag: "feature",   text: "Is it a specific tool or ad feature?" },
@@ -3485,6 +3746,12 @@ const GAMES = [
       { tag: "tiktok",    text: "Is it a TikTok thing?" }
     ],
     concepts: [
+      { name: "The Great Convergence", tags: ["dec4", "ai", "rivals"],
+        explain: "Same models, same data, same defaults: AI pulls brands towards the same average." },
+      { name: "OneView", tags: ["dec4", "ai", "metric", "feature", "company", "data"],
+        explain: "M+C Saatchi Performance's AI-powered media effectiveness tool: incrementality testing plus MMM." },
+      { name: "TikTok Made Me Buy It", tags: ["dec4", "video", "social", "commerce", "tiktok"],
+        explain: "Discovery and purchase in the same scroll: TikTok's full-funnel promise." },
       { name: "Reverse Brief", tags: ["session4", "data"],
         explain: "Going back to the client to confirm objectives when the brief is unclear or misses an opportunity." },
       { name: "Brief Validator", tags: ["session4", "ai", "feature"],
