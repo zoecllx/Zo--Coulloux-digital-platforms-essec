@@ -1335,6 +1335,7 @@
     .fmt-item { display: block; font-size: 15px; line-height: 1.5; color: oklch(0.4 0.07 355); padding: 3px 0; }
     .pill-accent { align-self: flex-start; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--accent); color: #fff; }
     .ink-panel > h2 + .prof-sub { margin-top: -6px; }
+    .prof-photo { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; border: 3px solid oklch(0.85 0.08 355); margin-bottom: 4px; }
     .prof-sub { font-size: 14px; color: oklch(0.8 0.1 355); font-weight: 600; }
     .fact { font-size: 15px; line-height: 1.5; color: oklch(0.9 0.03 355); padding: 12px 0; border-bottom: 1px solid oklch(0.4 0.09 355); }
     .fact:last-child { border-bottom: none; }
@@ -1780,6 +1781,7 @@ const COURSE = {
   programme: "MSc Marketing Management & Digital",
   school: "ESSEC Business School, Asia-Pacific campus (Singapore)",
   professor: "Madina Kalyayeva",
+  professorPhoto: "images/madina-kalyayeva.jpg",   // round photo on the professor card ("" = none)
   semester: "Autumn 2026",
   tagline: "Master the tools, drive the results.",
   description: [
@@ -3789,7 +3791,7 @@ const GUEST_3 = {
       title: "Meet the guest speaker",
       intro: "From LinkedIn Marketing Solutions.",
       items: [
-        { name: "Cindy Leong", role: "Head of Scaled Agency Growth APAC, LinkedIn",
+        { name: "Cindy Leong", role: "Head of Scaled Agency Growth APAC, LinkedIn", photo: "images/cindy-leong.jpg",
           description: "Works with agencies across Asia-Pacific at LinkedIn Marketing Solutions, helping them grow and use LinkedIn to connect brands with the world's largest professional audience." }
       ]
     },
@@ -6102,6 +6104,11 @@ function buildCourse(page) {
   COURSE.structure.forEach(st => grading.append(el("span", "fmt-item", "✿ " + st)));
 
   const prof = el("div", "ink-panel");
+  if (COURSE.professorPhoto) {
+    const img = el("img", "prof-photo");
+    img.src = COURSE.professorPhoto; img.alt = "Portrait of " + COURSE.professor; img.loading = "lazy";
+    prof.append(img);
+  }
   prof.append(el("span", "pill-accent", "Professor"), el("h2", "", COURSE.professor),
               el("span", "prof-sub", "Course lecturer, ranked #1 lecturer at ESSEC Asia"));
   COURSE.professorFacts.forEach(f => prof.append(el("span", "fact", "✦ " + f)));
