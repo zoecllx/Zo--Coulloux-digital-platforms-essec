@@ -2893,11 +2893,21 @@ const GUEST_4 = {
 
 /* ---------- GUEST 5: TikTok, the TikTok effect (4 Dec 2026, afternoon) ---------- */
 const GUEST_5 = {
-  summary: "TikTok presented the TikTok effect: entertainment that seamlessly drives full-funnel impact, building brands and " +
-           "driving commerce at the same time. The team decoded content and creators, showed who is on the platform in APAC, " +
-           "and replaced the old linear funnel with an infinity loop where discovery, purchase and reviews never stop.",
+  summary: "Yinren, Head of Global Accounts APAC at TikTok, presented the TikTok effect: entertainment that seamlessly drives " +
+           "full-funnel impact. The session decoded content, creators and sales (ad formats, TikTok Shop and real case studies), " +
+           "replaced the linear funnel with an infinity loop, and showed what comes next with AI, before a Q&A.",
 
   sections: [
+    {
+      type: "people",
+      title: "Meet the guest speaker",
+      intro: "Hello from TikTok.",
+      items: [
+        { name: "Yinren", role: "Head of Global Accounts APAC, TikTok",
+          description: "Leads TikTok's relationships with some of the world's biggest advertisers in Asia-Pacific, a portfolio that includes L'Oréal, Unilever, P&G, Nestlé, PepsiCo, Coca-Cola, Mars, Mondelēz, McDonald's, LVMH, Google, Apple, Samsung and Disney." }
+      ]
+    },
+
     {
       type: "stats",
       title: "TikTok in numbers",
@@ -2983,14 +2993,90 @@ const GUEST_5 = {
     {
       type: "cards",
       title: "Decoding creators",
-      intro: "Solution: let creators tell the story.",
+      intro: "Solution: let creators tell the story. Click each one.",
       items: [
         { name: "The creator flywheel",
-          detail: "An open flow of communication and inspiration: creators make content, the community reacts and creates, which inspires creators again." },
-        { name: "Trust drives action",
-          detail: "Among people who took an off-platform action because of a TikTok, 72% say they got reviews from creators they trust on TikTok, more than on any other platform." },
-        { name: "The rest of the session",
-          detail: "The agenda also decoded sales and what's next with AI, with an interactive \"This or That\" game and a Q&A." }
+          detail: "An open flow of communication and inspiration: creators make content, the community reacts and creates, which inspires creators again. 72% of people who acted off-platform after a TikTok got reviews from creators they trust." },
+        { name: "Why it works",
+          detail: "Creators build favourability and trust: +9% ad recall from creator-led branded content, 3 in 4 viewers find messages in creator videos believable, and 64% buy a product after watching creator advertising." },
+        { name: "Find your favourite gurus",
+          detail: "Creators are TikTok experts (trends, conversations, happenings), trusted by their communities, add realness to your message and are the gateway to new audiences." },
+        { name: "Changing the industry standard",
+          detail: "Pocky Indonesia received 812,000 TikTok submissions to a recipe challenge; Heinz and Absolut turned Gigi Hadid's viral vodka pasta into a sauce that became the #1 best-selling SKU." },
+        { name: "L'Oréal's Viral Beauty",
+          detail: "A division-wide campaign for the community, driven by creators: a custom soundtrack and hashtag challenge (250M views, 1.5k creators) and 800+ hours of localised livestreams with record-breaking GMV." },
+        { name: "Culture-led campaigns",
+          detail: "Maybelline Vietnam broke cultural barriers by shining a light on women rappers, and Amazon Prime used TikTok-first features to activate its biggest fans." }
+      ]
+    },
+
+    {
+      type: "cards",
+      title: "Decoding sales: the ad toolbox",
+      intro: "Solution: plan your full funnel on TikTok. Brand ads help you gain the spotlight, reach and influence consistently, join the cultural conversation and drive authenticity at scale.",
+      items: [
+        { name: "TopView & TopFeed",
+          detail: "TopView is the biggest billboard on TikTok, the first thing users see when they open the app; TopFeed secures the first in-feed slot to create buzz." },
+        { name: "Brand Auction & Standard Feed",
+          detail: "Brand Auction Reach is the most flexible buy to drive reach at scale; Standard Feed (reach & frequency) pre-books in-feed ads for moments that need certainty." },
+        { name: "The Pulse suite",
+          detail: "Be part of cultural moments as they happen: Max Pulse (top 4% of trending, brand-safe content), Pulse Lineups (by category or season) and Pulse Premiere (premium publishers)." },
+        { name: "Branded Mission & Effects",
+          detail: "Branded Mission turns TikTok's creator community into authentic brand voices; Branded Effects immerse audiences in the brand through augmented reality." },
+        { name: "Recipes",
+          detail: "Ready-made media plans by objective and budget. Launching a product (pre-seed/tease, launch, post-launch) brought +6–8% awareness for advertisers who used it." },
+        { name: "Magic moments",
+          detail: "Seasonal packages around the moments people celebrate in Southeast Asia: Tết, Christmas and the holidays, and Ramadan." }
+      ]
+    },
+
+    {
+      type: "compare",
+      title: "TikTok Shop: a closed loop",
+      intro: "Why TikTok Shop? TikTok says it is likely the only closed-loop ecosystem in Southeast Asia.",
+      labels: ["Other platforms", "TikTok Shop"],
+      items: [
+        { topic: "The journey",
+          before: "Users discover a product, then are redirected to a brand site or marketplace to buy.",
+          after:  "Users discover and purchase without leaving the app: 61% bought something directly on TikTok, or right after seeing it there." },
+        { topic: "Growing a product",
+          before: "One launch, then hope.",
+          after:  "First sale → growing SKU → hero SKU → super hero SKU: pick the right SKUs, work with creators, go LIVE, bundle, and use GMV Max." },
+        { topic: "Planning",
+          before: "Isolated campaigns.",
+          after:  "A full-year cadence built on monthly double-day sales (1.1 to 12.12), paydays and always-on campaigns." }
+      ]
+    },
+
+    {
+      type: "stats",
+      title: "TikTok Shop case studies",
+      intro: "Beauty brands in Thailand and Vietnam.",
+      items: [
+        { value: 12.1, decimals: 1, label: "ROAS for NIVEA Thailand", note: "mixing affiliates' short videos and creators' long stories" },
+        { value: 557, prefix: "+", suffix: "%", label: "NIVEA product impressions", note: "and +43% total GMV" },
+        { value: 49, suffix: "%", label: "Of NIVEA orders were \"Pick-My-Bundle\"", note: "+16% livestream GMV vs the month before" },
+        { value: 213, prefix: "+", suffix: "%", label: "ANESSA Vietnam live watch views", note: "+119% followers, +27% GMV" }
+      ]
+    },
+
+    {
+      type: "cards",
+      title: "What's next with AI",
+      intro: "ByteDance and TikTok's history and roadmap in AI, built around community, creators and businesses.",
+      items: [
+        { name: "Built on AI from the start",
+          detail: "Since the early 2010s, bets on smart delivery, natural language processing and recommendation engines became the backbone of the award-winning For You page. ByteDance ranked #1 in TIME's most influential AI companies." },
+        { name: "Two needs to meet",
+          detail: "Consumers crave more content, better quality, now. Marketers need more creatives, better oversight and speed to market." },
+        { name: "For the community",
+          detail: "TikTok Tako, an AI assistant built into the user journey, and AI labelling that helps creators disclose AI-generated content." },
+        { name: "For creators",
+          detail: "Creator Search Insights turns trending topics into full video plans in seconds (hooks, titles, hashtags, script), and TikTok One connects creators with brands." },
+        { name: "For businesses",
+          detail: "Symphony for AI creative (now with ByteDance's Dreamina Seedance video model), Smart+ for controllable automation across the mid and lower funnel, and brand safety checked in five layers." },
+        { name: "Agentic commerce",
+          detail: "AI that helps people discover, consider and buy in one seamless flow. US$17.5T of consumer commerce could be influenced by AI agents by 2030, and 68% of retailers expect to deploy agentic AI within 12 months." }
       ]
     },
 
@@ -3000,22 +3086,22 @@ const GUEST_5 = {
       blocks: [
         { heading: "What stayed with me",
           prompt: "",
-          text: ["The infinity loop. I was taught the funnel as a straight line, and TikTok simply erased the end of it: you discover, buy, review, and your review becomes someone else's discovery. And, as a perfume lover working on Nespresso Parfums for our group project, I loved seeing a fragrance pyramid explained by a creator as an example of a TikTok-first ad."] },
+          text: ["The infinity loop. I was taught the funnel as a straight line, and TikTok simply erased the end of it: you discover, buy, review, and your review becomes someone else's discovery. TikTok Shop closes the loop completely, since people never leave the app. And as a perfume lover working on Nespresso Parfums, I loved seeing a fragrance pyramid explained by a creator as an example of a TikTok-first ad."] },
         { heading: "Key insights",
           prompt: "",
           text: ["Three things changed how I see the platform. First, attention: sound-on and full-screen means TikTok sells undivided attention, not just impressions. Second, TikTok is not a copy of Instagram: 35% of its APAC users are not on Instagram and 85% are not on Pinterest, so it brings reach you cannot buy elsewhere. Third, content has to be made for TikTok first, in 9:16 with fast transitions and real people, not recycled from TV."] },
         { heading: "Through my influence lens",
           prompt: "",
-          text: ["Having worked on influence campaigns at Storyz, the creator flywheel felt very familiar. When 72% of people who act after a TikTok rely on creators they trust, the creator is the media. The audience wants relatable, real content and the freedom to create, so brands have to brief creators like partners and accept losing a bit of control. The skill is choosing the right voices, not writing the perfect script."] },
+          text: ["Having worked on influence campaigns at Storyz, the creator part spoke to me most. 3 in 4 viewers find creator messages believable and 64% buy after creator advertising: the creator is the media. L'Oréal's Viral Beauty, with 1,500 creators and 800 hours of livestreams, shows the scale it can reach. Brands have to brief creators like partners and accept losing a bit of control; the skill is choosing the right voices, not writing the perfect script."] },
         { heading: "The luxury question",
           prompt: "",
-          text: ["TikTok is abundance and speed; luxury is scarcity and restraint. \"TikTok made me buy it\" works for a cleanser, much less for a handbag at several thousand euros. But the culture slide gave me the answer: TikTok's community curates aesthetics, reimagines classics and pushes product storytelling, as Balenciaga did. That is exactly where luxury belongs on TikTok: in culture and craft, behind the scenes, while the purchase stays in the Maison's own world."] },
+          text: ["TikTok is abundance and speed; luxury is scarcity and restraint. Bundles, double-day sales and \"TikTok made me buy it\" work for NIVEA or a cleanser, much less for a Maison. But the culture slides gave me the answer: TikTok's community curates aesthetics, reimagines classics and pushes product storytelling, as Balenciaga did. That is where luxury belongs on TikTok, in culture and craft, while the purchase stays in the Maison's own world. LVMH being on Yinren's client list shows the big Maisons already think the same."] },
         { heading: "For our Nespresso Parfums launch",
           prompt: "",
-          text: ["This session gave me ideas I want to bring to my group: TikTok-first, sensorial content (the ASMR of a capsule, the sound of the spray), creators explaining the fragrance notes like a coffee tasting, all in 9:16. With 45% of APAC users aged 25 to 34 and 59% women, the audience fits a gourmand perfume. The infinity loop also means planning for reviews and participation after the launch, not only for the first wave of awareness."] },
-        { heading: "Morning vs afternoon",
+          text: ["This session gave me ideas I want to bring to my group: TikTok-first, sensorial content (the ASMR of a capsule, the sound of the spray), creators explaining the fragrance notes like a coffee tasting, and a Recipe-style plan in three phases, tease, launch and post-launch. With 45% of APAC users aged 25 to 34 and 59% women, the audience fits a gourmand perfume. The infinity loop also means planning for reviews and participation after the launch, not only for the first wave of awareness."] },
+        { heading: "AI, and morning vs afternoon",
           prompt: "",
-          text: ["The two sessions of the day spoke to each other. In the morning, M+C Saatchi warned that AI makes every brand look the same; in the afternoon, TikTok showed a platform built on trends everyone copies. My takeaway: on TikTok too, the brands that win do not follow every trend, they bring a point of view people recognise in the first second."] }
+          text: ["The two sessions of the day spoke to each other. In the morning, M+C Saatchi warned that AI makes every brand look the same; in the afternoon, TikTok presented Symphony, which generates creatives at scale, and agentic commerce, where AI could shop for us. I find it exciting, and I appreciated the AI labelling and five layers of brand safety, but it confirms the morning's lesson: when everyone can make more, the brands that win bring a point of view people recognise in the first second."] }
       ]
     },
 
@@ -3086,7 +3172,7 @@ const SESSIONS = [
     data: GUEST_4 },
   { kind: "guest", tabLabel: "Guest · TikTok", date: "2026-12-04",
     title: "The TikTok Effect: Decoding Content, Creators, Sales and AI",
-    speaker: "TikTok (guest speakers, afternoon session)",
+    speaker: "Yinren, Head of Global Accounts APAC · TikTok (guest speaker, afternoon session)",
     data: GUEST_5 }
 ];
 
@@ -3660,6 +3746,26 @@ const BANK_GUEST_5 = {
       ]
     },
     {
+      type: "match",
+      title: "Pick the Ad Product",
+      instructions: "Which TikTok ad product is it?",
+      choices: ["TopView", "TopFeed", "Max Pulse", "Branded Mission", "Branded Effect", "Smart+"],
+      questions: [
+        { prompt: "The biggest billboard: the first ad users see when they open the app", answer: "TopView",
+          explain: "TikTok's most premium placement, for mass awareness." },
+        { prompt: "The first in-feed slot, to create buzz", answer: "TopFeed",
+          explain: "Shine in the spotlight with the first in-feed placement." },
+        { prompt: "Ads next to the top 4% of trending, brand-safe content", answer: "Max Pulse",
+          explain: "Part of the Pulse suite, for cultural moments." },
+        { prompt: "Creators make authentic content for your brand at scale", answer: "Branded Mission",
+          explain: "It leverages TikTok's creator community." },
+        { prompt: "Immerse your audience in the brand with augmented reality", answer: "Branded Effect",
+          explain: "AR effects that people use in their own videos." },
+        { prompt: "AI automation for mid and lower-funnel performance", answer: "Smart+",
+          explain: "Better efficiency, with controllable automation." }
+      ]
+    },
+    {
       type: "text",
       title: "Bonus Question",
       instructions: "One last one, worth a bonus point!",
@@ -3735,9 +3841,9 @@ const GAMES = [
   },
   {
     tabLabel: "The TikTok Effect",
-    intro: "The infinity loop, TikTok's audience in APAC, and what makes an ad TikTok-first.",
+    intro: "The infinity loop, TikTok's audience in APAC, what makes an ad TikTok-first, and the ad toolbox.",
     takeaway: "No start, no end: on TikTok the funnel is an infinity loop, and creators are the media.",
-    rounds: [fromBank(BANK_GUEST_5, 1), fromBank(BANK_GUEST_5, 2), fromBank(BANK_GUEST_5, 3), fromBank(BANK_GUEST_5, 4)]
+    rounds: [fromBank(BANK_GUEST_5, 1), fromBank(BANK_GUEST_5, 2), fromBank(BANK_GUEST_5, 3), fromBank(BANK_GUEST_5, 4), fromBank(BANK_GUEST_5, 5)]
   },
 
   /* ---------- WORD GAME (Wordle style) ----------
